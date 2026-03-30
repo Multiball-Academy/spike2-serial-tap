@@ -1,0 +1,11 @@
+# Credentials - DO NOT COMMIT
+credentials.h
+
+# Build artifacts
+build/
+.pio/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
